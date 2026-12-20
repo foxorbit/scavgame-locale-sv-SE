@@ -3961,188 +3961,188 @@
                 "Nhh... Varför... Varför? Det där var en av våra egna..."
             ],
             "tradeemeet": [
-                "Hey!",
-                "Hello?",
-                "Oh! Hello!",
+                "Hej!",
+                "Hallå?",
+                "Åh! Hallå!",
                 "Hm?",
-                "Finally, someone...",
-                "...Hello?",
+                "Äntligen, någon...",
+                "...Hallå?",
                 "Hay!",
-                "Hello!"
+                "Hallå!"
             ],
             "tradermeetnormal": [
-                "Hey!",
-                "Hello!",
-                "Oh! Someone finally came over...",
+                "Hej!",
+                "Hallå!",
+                "Åh! Äntligen kommer någon förbi...",
                 "Oh! Heya.",
-                "Hey! Glad to see someone alive.",
-                "Hey, buddy.",
-                "Welcome!"
+                "Hej! Kul att se någon vid liv.",
+                "Hej, kompis.",
+                "Välkommen!"
             ],
             "tradermeetgood": [
-                "Ah! Hi!!",
-                "Hello! How are ya?",
-                "Aah! Hello!! Hi!"
+                "Ah! Hej!!",
+                "Hallå! Hur mår du?",
+                "Aah! Hallå!! Hej!"
             ],
             "tradermeetbad": [
-                "Hheeyy...I dislike your presence..?",
-                "H... Hello... Uhh...",
-                "...Hey.",
-                "...Hm. Hello."
+                "Hheejj...Jag gillar inte din närvaro..?",
+                "H... Hej... Öh...",
+                "...Hej.",
+                "...Hm. Hej."
             ],
             "traderhugsuccess": [
-                "Awww... Thank you.",
-                "Ahhh... Thank you, buddy.",
-                "Mmmh... Aww, thanks!",
-                "Ah! Mmhh... Thank you...",
-                "Aw! You're so nice!",
-                "...Thank you, I needed that."
+                "Åhhh... Tack.",
+                "Ahhh... Tack, kompis.",
+                "Mmmh... Åhh, tack!",
+                "Ah! Mmhh... Tack...",
+                "Åh! Du är så snäll!",
+                "...Tack, det behövde jag."
             ],
             "traderhugfail": [
-                "AHHH! Don't touch me out of nowhere...",
-                "Hey! No touchy.",
-                "Aghh! Hey! No touchies!",
-                "I'll pass...",
-                "No thanks.",
-                "Wh- Hey! Get your paws off of me.",
-                "Hey! Don't touch me! I don't trust you."
+                "AHHH! Rör mig inte bara sådär...",
+                "Hörru! Rör inte.",
+                "Aghh! Hörru! Rör mig inte!",
+                "Jag står över...",
+                "Nej tack.",
+                "Va- Hörru! Bort med tassarna.",
+                "Hörru! Rör inte mig! Jag liter inte på dig."
             ],
             "traderhagglesuccess": [
-                "...Okay!",
-                "Mmmmhmmm... Got it.",
-                "I'll think about it.",
-                "I'll consider...",
-                "Y-yeah... Sure...",
-                "Makes sense to me!",
-                "Uh huh.",
-                "Hmm... Okay."
+                "...Okej!",
+                "Mmmmhmmm... Uppfattat.",
+                "Jag ska fundera på det.",
+                "Jag överväger...",
+                "J-javisst...",
+                "Låter rimligt!",
+                "Mhm.",
+                "Hmm... Okej."
             ],
             "traderhagglefail": [
-                "You didn't sound very convincing there.",
-                "...No, thanks.",
-                "Nuh uh.",
-                "Not interested.",
-                "What? Why would I do that..?",
+                "Du lät inte direkt övertygande där.",
+                 "...Nä tack.",
+                "Näpp.",
+                "Inte intresserad.",
+                "Va? Varför skulle jag göra det..?",
                 "Meeehhh... Another time.",
                 "Meh.",
                 "...Nhh...",
-                "...Ugh. Sorry."
+                "...Ugh. Ledsen."
             ],
             "traderdepressed": [
-                "...Uh... ...Are you okay? You look a little... Disgruntled...?",
-                "...No greetings or anything...? Wh... Why are you looking at me like that...",
-                "...? ...Um...  ...Hello..? ...You there..?",
-                "...You look terrified. Are you okay? Hello...?",
-                "Hey! How are yooouuuu......you don't look so well there, buddy... Uhm...",
-                "Hey! ...What's with that piercing look? Uhm..."
+                "...Öh... ...Är allt bra? Du ser lite... Nere...?",
+                "...Ingen hälsning eller något...? Var... Varför tittar du på mig så där...",
+                "...? ...Öh...  ...Hallå..? ...Någon hemma..?",
+                "...Du ser livrädd ut. Är allt bra? Hallå...?",
+                "Hej! Hur mår duuuu......du ser inte direkt bra ut, kompis... Öh...",
+                "Hej! ...Vad är det med den blicken? Öhm..."
             ],
             "tradergiveitem": [
-                "Thanks!",
+                "Tack!",
                 "Adding that to the count.",
-                "Thank you!",
-                "I'll be needing that.",
+                "Tackar!",
+                "Den kommer jag behöva.",
                 "Aye! Thanks!",
-                "Good!"
+                "Bra!"
             ],
             "tradergiveitemrefuse": [
-                "Alright... That's enough for today, my bag's all full.",
-                "Hey, enough gifts! I don't want to give out all my stock to you."
+                "Okej... Det är nog för idag, min väska är helt full.",
+                "Hörru, nog med gåvor! Jag vill inte ge ut hela mitt lager till dig."
             ],
             "traderbuy": [
                 "Here you are. Cheers!",
                 "Alright! Here's your pick. Good luck out there.",
                 "Have this. Thank ya, mate.",
-                "Here, have this.",
-                "Pleasure doing business with you, haha.",
-                "There."
+                "Här, ta den här.",
+                "Trevligt att göra affärer med dig, haha.",
+                "Så."
             ],
             "traderbuyfail": [
-                "Gimmie a few more things.",
-                "I'm not going first.",
-                "Hand over a few more things first.",
-                "Pay first!"
+                "Ge mig lite mer grejer.",
+                "Jag går inte först.",
+                "Ge mig lite mer saker först.",
+                "Betala först!"
             ],
             "traderbuyfailmaxvalue": [
-                "Sorry, that's all I'm willing to trade for now.",
-                "Out of stock! Sorry! You've bought so much already..."
+                "Ledsen, det var allt jag ville byta just nu.",
+                "Slut på lagret! Tyvärr! Du har redan köpt så mycket..."
             ],
             "traderwarning": [
-                "Leave.",
-                "Leave. Now.",
-                "Out! Get out!",
-                "Leave this pod.",
-                "I don't like you being here. Leave.",
-                "Leave!",
-                "Out.",
-                "Get out of here!",
-                "Get lost.",
-                "Fuck off!",
-                "Fuck off."
+                "Gå.",
+                "Gå. Nu.",
+                "Ut! Gå ut!",
+                "Lämna den här kapseln.",
+                "Jag vill inte ha dig där. Gå iväg.",
+                "Stick!",
+                "Ut.",
+                "Ut härifrån!",
+                "Stick iväg.",
+                "Dra åt helvete!",
+                "Dra åt skogen."
             ],
             "tradercombat": [
-                "I'm done with your shit.",
-                "Fuck OFF!",
-                "I'M DONE WITH YOU!",
-                "FUCK YOU!",
-                "OUT! GET OUT! NOW! OUT!",
-                "GET OUT!"
+                "Jag har fått nog av dina dumheter.",
+                "Dra åt HELVETE!",
+                "JAG ÄR LESS PÅ DIG!",
+                "DRA ÅT HELVETE!",
+                "UT! GÅ UT! NU! UT!",
+                "FÖRSVINN!"
             ],
             "traderthreatensuccess": [
-                "Okay, okay, jeez... Take whatever, just don't hurt me...",
-                "Asshole... Fine. Go ahead. Please leave after.",
-                "Nggh... Fuck you... Take what you want and leave!",
-                "Please don't hurt me! Take something and... Please leave...",
-                "...Okay. Take something and do not come back. Spare the threats."
+                "Okej, okej, jösses... Ta vad som helst, gör mig bara inte illa...",
+                "Rövhål... Okej. Här får du. Snälla gå sen.",
+                "Nggh... Fan ta dig... Det det du vill ha och gå!",
+                "Snälla gör mig inte illa! Ta något och... Snälla gå...",
+                "...Okej. Ta något och kom inte tillbaka. Sluta hota."
             ],
             "traderlightbreak": [
                 "Dude, what the fuck? Why would you do that? Fuck off.",
-                "...Did you really think I would not see that. You fucker. Get out!",
-                "Hey! What the hell! I needed that! Get the fuck out!",
-                "Ahh! You THIEF! Get the hell out!",
+                "...Trodde du verkligen att jag inte skulle se det där. Din jävel. Gå ut!",
+                "Hörru! Vad fan! Jag behövde den där! Ut för helvete!",
+                "Ahh! Din TJUV! Gå ut för helvete!",
                 "Dude. Okay... Okay then. Okay... I... Uh... Please leave."
             ],
             "traderwakegreet": [
-                "Good mornin'.",
-                "Hi! You're up now.",
-                "Morning, sleepyhead.",
-                "How didya rest?",
-                "Hope you slept well.",
-                "Wakey wakey!"
+                "Gomorron.",
+                "Hej! Du är uppe nu.",
+                "Morgon, sömntuta.",
+                "Har du sovit bra?",
+                "Hoppas du sovit gott.",
+                "Up och hoppa!"
             ],
             "traderseegun": [
                 "...Woah there! Put that gun away, man... Anyway.",
-                "Hey! What's with the gun? Put that away, please. ...So.",
-                "I hope you're not using that gun, haha.",
-                "Ey, I don't have a gun, so put yours away, bud."
+                "Hörru! Varför har du en bössa? Stoppa undan den där, tack. ...Så.",
+                "Jag hoppas du inte använder den där bössan, haha.",
+                "Hörru, Jag har inget vapen, så stoppa undan ditt, pysen."
             ],
             "tradermeetimpairedspeech": [
-                "...Huh? What? Is there something in your mouth? I can't understand you...",
-                "Mmmff mff mmmmfff mhfff! That's what you sound like.",
-                "I get that this is a bad scenario we're in, but you can at least put in some effort into speaking clearly..."
+                "...Huh? Va? Har du något i munnen? Jag kan inte förstå dig...",
+                "Mmmff mff mmmmfff mhfff! Det är så du låter.",
+                "Jag förstår att vi befinner oss i en dålig situation, men du kan åtminstone anstränga dig lite för att tala tydligt..."
             ],
             "traderseehurt": [
-                "Since you're hurt, I'll let ya grab a bandage for free if you can find one around here...",
-                "Aww, you're hurt. If you can find a bandage on me, you can take it! I don't remember if I have one...",
-                "Ohh, you don't seem to be doing well... Tell ya what, you can grab a bandage for free if you see one."
+                "Eftersom du är skadad, Så låter jag dig ta ett förband gratis om du hittar ett här någonstans...",
+                "Åhh, du är skadad. Om du hittar ett förband på mig, så får du det! Jag minns inte om jag har ett...",
+                "Åhh, det verkar inte gå bra för dig... Vet du vad, du kan få ta ett förband gratis om du hittar ett."
             ],
             "tradermove": [
-                "Oh, sorry. Here."
+                "Åh, ursäkta. Här."
             ],
             "tradermovefail": [
-                "Huh? Why? What are you trying to do..? I don't trust you."
+                "Hm? Varför? Vad försöker du..? Jag litar inte på dig."
             ],
             "swingresponse": [
-                "I'M SORRY!",
-                "STOP IT!",
+                "FÖRLÅT MIG!",
+                "SLUTA!",
                 "AGH!",
-                "QUIT!",
-                "FUCKER!",
-                "Stop!",
+                "LÄGG AV!",
+                "JÄVEL!",
+                "Stopp!",
                 "AAH!",
                 "NGH!",
-                "FUCK.",
-                "Fuck. Fuck. Fuck!",
-                "YOU!"
+                "FAN.",
+                "Fan. Fan. Fan!",
+                "DU DIN!"
             ],
             "braindamaged": [
                 "I taste metal.",
@@ -4293,56 +4293,56 @@
                 "GO TO HELL!!!!"
             ],
             "vomitresponse": [
-                "Uuuhmm... You good..?"
+                "Öööhmm... Mår du bra..?"
             ],
             "vomitbloodresponse": [
-                "Ack! Did you just... Oh... Hey, you know you just... Threw up blood, right?"
+                "Urk! Spydde du just... Oj... Du vet att du just... spydde blod, eller?"
             ],
             "hungryresponse": [
-                "There's a bunch of food out there, you know...",
-                "Well, I could give you food in exchange for something..?"
+                "Finns en del mat där ute, vet du...",
+                "Tja, jag skulle nog kunna ge dig lite mat i utbyte mot något..?"
             ],
             "thirstyresponse": [
-                "I'd wager you can find some water out...",
-                "Last I heard you can only go for three \"days\" without water, haha..."
+                "Jag tror nog du kan hitta något att dricka där ute...",
+                "Sist jag hörde kan man bara gå tre \"dagar\" utan vatten, haha..."
             ],
             "sadresponse": [
-                "Hey, it's okay... You're still alive and kicking, right..."
+                "Hej, det är okej... Du lever ju än, eller hur..."
             ],
             "depressedresponse": [
-                "...Calm down, please... It'll be fine..."
+                "...Lugna ner, snälla... Allt kommer bli bra..."
             ],
             "selfharmresponse": [
-                "...W-why... Did you..."
+                "...V-varför... Gjorde du..."
             ],
             "braindamagedresponse": [
-                "...You don't sound... Very well.",
-                "...What?"
+                "...Du låter inte riktigt... Bra.",
+                "...Va?"
             ],
             "hotresponse": [
-                "Turn the heat down, then."
+                "Sänk värmen, då."
             ],
             "coldresponse": [
-                "You know, we do have a heater here..."
+                "Du vet väl att vi har ett element här..."
             ],
             "bleedingresponse": [
-                "It... Does look bad... But, I... I'm sure you can fix it...",
-                "H-hey, calm down. You'll be okay."
+                "Det... Ser ganska dåligt ut... Men, jag... jag tror du kan fixa det...",
+                "H-hej, lugna dig. Du kommer klara dig."
             ],
             "painresponse": [
-                "Are you okay..? Why do you hurt?",
-                "Did you step on something?"
+                "Är du okej..? Varför har du ont?",
+                "Trampade du på något?"
             ],
             "dirtyresponse": [
-                "...We have a shower, you know. Or... Just, go swim in the pools out and about..."
+                "...Vi har en dusch, vet du väl. Eller... Bara, gå och bada i några av pölarna där ute..."
             ],
             "encumberedresponse": [
-                "Wouldn't hurt to leave some of your stuff with me.",
-                "I'll take good care of your things!"
+                "Skulle inte skada att lämna några av dina grejer med mig.",
+                "Jag kan ta väl hand om dina grejer!"
             ],
             "dyingresponse": [
-                "Crap... Uh... I never learned how to resuscitate others...",
-                "I... Uh... I hope you'll be alright..."
+                "Fan... Öh... Jag lärde mig aldrig att återuppliva andra...",
+                "Jag... Öh... Jag hoppas du kommer klara dig..."
             ]
         },
         {
