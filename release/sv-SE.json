@@ -4347,17 +4347,17 @@
         },
         {
             "seeGravel": [
-                "It seems I have arrived.",
-                "New ground.",
-                "ETA: Zero hours, zero minutes, and now.. zero seconds.",
-                "How novel. Time to set out, then.",
-                "Not unlike what I envisioned during training.",
-                "Need to stay rational.",
-                "Peculiar.",
-                "Fascinating, if nothing else.",
-                "A change of pace.",
-                "It seemingly is dark here.",
-                "New environment. Curious."
+                "Det verkar som att jag har anlänt.",
+                "Ny mark.",
+                "ETA: Noll timmar, noll minuter, och nu.. noll sekunder.",
+                "Vad ovanligt. Dags att ge mig ut, då.",
+                "Inte olikt vad jag föreställde mig under träningen.",
+                "Måste hålla mig rationell.",
+                "Märkligt.",
+                "Fascinerande, om inget annat.",
+                "Lite omväxling.",
+                "Det verkar vara mörkt här.",
+                "Ny miljö. Märkligt."
             ],
             "eatGood": [
                 "Pleasant.",
