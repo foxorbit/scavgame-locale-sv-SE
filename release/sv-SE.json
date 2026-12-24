@@ -4453,40 +4453,40 @@
                 "Jag har vilat."
             ],
             "sick": [
-                "I am sick.",
-                "My stomach is in a state of unrest.",
-                "I am unwell.",
-                "My body appears repulsed.",
-                "Something in my stomach has gone awry.",
-                "It appears I am sick.",
-                "It seems my body is fighting toxins."
+                "Jag är sjuk.",
+                "Min mage gör uppror.",
+                "Jag mår inte bra.",
+                "Min kropp verkar äcklad.",
+                "Något i min mage har gått snett.",
+                "Det verkar som att jag är sjuk.",
+                "Det verkar som att min kropp bekämpar gifter."
             ],
             "verysick": [
-                "Will... Expel... Stomach contents...",
-                "Too sick... To function.",
-                "My body... betrays me...",
-                "Need to discharge.. toxins...",
-                "My stomach... is fighting against me...",
-                "I must... Regurgitate...",
-                "It is approaching..."
+                "Kommer... Avlägsna... Maginnehåll...",
+                "För sjuk... För att fungera.",
+                "Min kropp... sviker mig...",
+                "Måste avlägsna.. gifter...",
+                "Min mage... kämpar mot mig...",
+                "Jag måste... Stöta upp...",
+                "Det är på väg..."
             ],
             "vomit": [
-                "Ghh... *cough* ...Let's just move on.",
-                "What previously was dinner now lies on the ground beneath.",
-                "Eugh... what a waste of nourishment.",
-                "I can still... taste the vomit..",
-                "Ugh...",
-                "Not satisfactory.",
-                "Wasted nutrients."
+                "Ghh... *host* ...Låt oss bara fortsätta.",
+                "Det som tidigare var middag ligger nu på marken nedanför.",
+                "Stön... vilket slöseri på näring.",
+                "Jag kan fortfarande... känna smaken av spyan..",
+                "Usch...",
+                "Inte tillfredsställande.",
+                "Bortslösad näring."
             ],
             "vomitblood": [
-                "Gghh... T-that signifies internal bleeding.",
-                "Hacck... Blood. Bleeding. Inside.",
-                "Uugh... Need.. treatment.",
-                "My vomit... *cough* ...tastes of metal.",
-                "I-It seems... I've regurgitated blood..",
-                "Not ideal.",
-                "Ghck... A sign of an underlying condition."
+                "Gghh... D-detta tyder på inre blödning.",
+                "Host... Blod. Blödande. Inombords.",
+                "Stön... Behöver... behandling.",
+                "Min spya... *host* ...smakar metall.",
+                "D-det verkar som... Jag har stött upp blod..",
+                "Inte idealt.",
+                "Ghck... Ett tecken på ett underliggande tillstånd."
             ],
             "full": [
                 "I am fully satiated.",
