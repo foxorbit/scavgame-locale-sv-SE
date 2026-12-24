@@ -4489,51 +4489,51 @@
                 "Ghck... Ett tecken på ett underliggande tillstånd."
             ],
             "full": [
-                "I am fully satiated.",
-                "I require no more sustenance for the time being.",
-                "This will hold me over for a while.",
-                "My caloric intake is sufficient.",
-                "Adequately fed.",
-                "This is well over the calorie norm."
+                "Jag är helt mätt.",
+                "Jag behöver ingen mer näring för tillfället.",
+                "Detta kommer att räcka ett tag.",
+                "Mitt kaloriintag är tillräckligt.",
+                "Tillräckligt närd.",
+                "Detta är väl över kalorinormen."
             ],
             "hungry": [
-                "I require sustenance.",
-                "I am hungry.",
-                "It seems I require nourishment.",
-                "I am salivating.",
-                "I require nutrients.",
-                "I need to have energy intake.",
-                "Food required."
+                "Jag behöver näring.",
+                "Jag är hungrig.",
+                "Det verkar som om jag behöver näring.",
+                "Det vattnas i munnen.",
+                "Jag behöver näring.",
+                "Jag behöver få i mig energi.",
+                "Mat behövs."
             ],
             "starving": [
-                "I urgently require sustenance...",
-                "This is a painful, burning hunger.",
-                "I need food to focus...",
-                "Stomach... Crying...",
-                "Starvation imminent.",
-                "Sustenance...Needed...",
-                "Food is critical for survival."
+                "Jag behöver akut näring...",
+                "Detta är en smärtsam, brännande hunger.",
+                "Jag behöver mat för att fokusera...",
+                "Magen... Skriker...",
+                "Svälten närmar sig.",
+                "Näring...Behövs...",
+                "Mat är nödvändigt för att överleva."
             ],
             "thirsty": [
-                "I require hydration.",
-                "I ought to consume water.",
-                "Hydration would be optimal.",
-                "My throat feels unusually dry. Verdict: Poor hydration.",
-                "Would be wise to prepare the day's water ration ahead of time.",
-                "I require water.",
-                "Water required."
+                "Jag behöver vätska.",
+                "Jag borde dricka vatten.",
+                "Vätsketillförsel vore optimalt.",
+                "Min hals känns ovanligt torr. Slutsats: Dåligt vätskeintag.",
+                "Det vore klokt att förbereda dagens vattenranson i förväg.",
+                "Jag behöver vatten.",
+                "Vatten behövs."
             ],
             "dehydrated": [
-                "I'm really dehydrated.",
-                "I am becoming dangerously dry on the inside.",
-                "Shouldn't be rationing water...",
-                "I believe my body's water content... is depleted.",
-                "Need to... replenish... liquids...",
-                "Situation necessitates.. hydration...",
-                "Dehydration...",
-                "Urgently... Water.",
-                "Dessication is... a pathetic way... to die...",
-                "Fluid intake is critical for continued survival..."
+                "Jag är riktigt uttorkad.",
+                "Jag börjar bli farligt torr inombords.",
+                "Borde inte ransonera vatten...",
+                "Jag tror att vattenreserven i min kropp... är förbrukad.",
+                "Behöver... fylla på... vätska...",
+                "Situationen kräver.. vätskeintag...",
+                "Uttorkning...",
+                "Brådskande... Vatten.",
+                "Uttorkning är... ett patetiskt sätt... att dö...",
+                "Vätskeintag är nödvändigt för att fortsätta överleva..."
             ],
             "limbmuscle": [
                 "My <limb> is in an immobile state.",
